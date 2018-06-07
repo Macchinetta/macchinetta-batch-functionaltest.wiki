@@ -1,0 +1,20 @@
+Tested Environment
+================================================================================
+
+2.0.1.RELEASE  (2018-03-09)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OS
+  CentOS 7.3 64bit
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+   * - Tomcat 8.5.20
+     - PostgreSQL 9.6.5
+     - OpenJDK 8u151
+
