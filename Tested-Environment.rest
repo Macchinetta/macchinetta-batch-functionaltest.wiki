@@ -18,6 +18,21 @@ Tested under the following combinations:
      - PostgreSQL 10.2
      - OpenJDK 11.0.2
 
+2.0.2.RELEASE  (2019-04-22)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+   * - Tomcat 8.5.40
+     - PostgreSQL 9.6.10
+     - OpenJDK 1.8.0.161
+
 2.0.1.RELEASE  (2018-03-09)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 OS
