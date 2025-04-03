@@ -1,6 +1,34 @@
 Tested Environment
 ================================================================================
 
+2.6.0.RELEASE  (2025-03-28)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+   * - Tomcat 10.1.33
+     - PostgreSQL Server 16.6
+     - Red Hat OpenJDK 21.0.5
+
+2.3.4.RELEASE  (2025-03-28)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+Tested under the following combinations:
+
+.. list-table::
+   :header-rows: 1
+
+   * - Application Server
+     - RDBMS
+     - JDK
+   * - Tomcat 9.0.97
+     - PostgreSQL Server 16.6
+     - Red Hat OpenJDK 21.0.5
+
 2.5.0.RELEASE  (2024-03-28)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Tested under the following combinations:
